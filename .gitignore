@@ -1,0 +1,6 @@
+
+ios/*.xcworkspace/xcuserdata
+ios/**/*.xcuserstate
+ios/**/DerivedData
+ios/**/.DS_Store
+ios/**/Pods
